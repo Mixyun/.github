@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Mixyun/mixyun/main/brand/icon.png" width="84" alt="混云"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mixyun/.github/main/profile/Mixyun-avatar.png" width="84" alt="混云"></p>
 <h1 align="center">混云 Mixyun</h1>
 <p align="center">把本地音乐、NAS 收藏和在线歌单放进同一个播放器。</p>
 <p align="center"><a href="https://github.com/Mixyun/mixyun/releases/latest"><strong>下载混云</strong></a> · <a href="https://github.com/Mixyun/mixyun/blob/main/docs/getting-started.md">使用指南</a> · <a href="https://github.com/Mixyun/plugins">插件市场</a> · <a href="https://github.com/Mixyun/mixyun/issues/110">开发路线图</a></p>
