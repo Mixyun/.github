@@ -15,3 +15,5 @@
 ## 参与开发
 
 [主程序贡献指南](https://github.com/Mixyun/mixyun/blob/main/CONTRIBUTING.md) · [插件开发文档](https://github.com/Mixyun/mixyun/blob/main/docs/plugins.md) · [插件投稿流程](https://github.com/Mixyun/plugins/blob/main/CONTRIBUTING.md) · [English](https://github.com/Mixyun/mixyun/blob/main/README.en.md)
+
+[跨仓待处理问题](https://github.com/issues?q=org%3AMixyun+is%3Aissue+is%3Aopen) · [跨仓待合并 PR](https://github.com/pulls?q=org%3AMixyun+is%3Apr+is%3Aopen)
